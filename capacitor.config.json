@@ -1,0 +1,7 @@
+{
+  "appId": "com.alessandro.bussola",
+  "appName": "Bussola",
+  "webDir": "www",
+  "android": { "backgroundColor": "#000000" },
+  "plugins": { "LocalNotifications": { "smallIcon": "ic_launcher", "iconColor": "#000000" } }
+}
